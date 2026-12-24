@@ -1,20 +1,42 @@
-﻿# Unreal Engine generated folders
+# Unreal Engine generated directories
 Binaries/
 DerivedDataCache/
 Intermediate/
 Saved/
 
-# Visual Studio
+# Visual Studio and IDE
 .vs/
+.vscode/
+.idea/
 *.sln
 *.suo
 *.user
 *.VC.db
+*.VC.opendb
 *.opendb
+*.sdf
+*.opensdf
 
-# Build outputs
-Build/
+# Unreal generated build files
+*.target
+*.modules
+*.obj
+*.pdb
+*.ilk
 
 # Logs and crash reports
 *.log
 Crashes/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/

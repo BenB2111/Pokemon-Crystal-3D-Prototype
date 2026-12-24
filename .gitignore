@@ -40,3 +40,4 @@ Desktop.ini
 __pycache__/
 *.pyc
 .venv/
+*.slnx

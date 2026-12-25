@@ -1,0 +1,11 @@
+# Local configuration
+Config/settings.local.json
+
+# Generated production files
+Workspace/*
+Logs/*
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
